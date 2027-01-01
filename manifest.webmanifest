@@ -1,0 +1,21 @@
+{
+  "name": "BetterAgno — Agno, Pangasinan Civic Portal",
+  "short_name": "BetterAgno",
+  "description": "Volunteer-run open civic portal for the Municipality of Agno, Pangasinan (1st District, Ilocos Region).",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0032a0",
+  "icons": [
+    {
+      "src": "/assets/images/logo/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/assets/images/logo/betteragno-emblem.svg",
+      "sizes": "128x128",
+      "type": "image/svg+xml"
+    }
+  ]
+}
