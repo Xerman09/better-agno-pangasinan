@@ -140,7 +140,7 @@ Only contracts explicitly naming **Agno, Pangasinan** are included:
 - **Agno Municipal Hall (Presidencia) & Town Plaza:** **Brgy. Poblacion East**, Rizal St. cor. Regidor St. (`16.11566, 119.79903`) — verified via PhilGEPS & Wikimedia Commons
 - **St. Catherine of Alexandria Parish Church:** **Brgy. Poblacion East**, Diocese of Alaminos (`16.11683, 119.79979`) — verified via Diocese of Alaminos & OSM
 - **Umbrella Rocks (Sitio Sabangan Norte):** **Brgy. Boboy** (`16.13393, 119.77638`) — verified via official DICT eLGU Agno portal (*"Integrated Comprehensive Plan of Umbrella Rocks Beach Sitio Sabangan Norte Barangay Boboy Agno, Pangasinan"*)
-- **Abagatanen Beach:** **Brgy. Boboy** (`16.14620, 119.76610`) — verified via LGU/coastal directory records
+- **Abagatanen Beach (Sitio Abagatanen):** **Brgy. Macaboboni** (`16.16394, 119.77189`) — verified via Municipality of Agno PhilGEPS Notice (`refid=11472993`: *"Construction of Slope Protection at Sitio Abagatanen, Brgy. Macaboboni"*) & Pangasinan coastal directory records
 - **PAGASA Agno Doppler Radar Station:** **Brgy. Boboy** (`16.15350, 119.77514`) — verified via OpenStreetMap
 - **Agno National High School (School ID `300154`):** **Brgy. Poblacion West**, Mabini St., 1,697 learners SY 2024–25 (`16.11916, 119.79572`) — verified via DepEd SDO Pangasinan I & OSM
 - **Agno Central School:** **Brgy. Poblacion West** (`16.11860, 119.79676`) — verified via OSM

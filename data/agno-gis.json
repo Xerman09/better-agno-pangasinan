@@ -174,11 +174,11 @@
     {
       "name": "Abagatanen Beach",
       "category": "Landmarks",
-      "barangay": "Brgy. Boboy",
-      "address": "Brgy. Boboy, Agno, Pangasinan · West Philippine Sea Coast",
-      "lat": 16.1462,
-      "lon": 119.7661,
-      "source": "LGU Agno Coastal Directory"
+      "barangay": "Brgy. Macaboboni",
+      "address": "Sitio Abagatanen, Brgy. Macaboboni, Agno, Pangasinan · West Philippine Sea Coast",
+      "lat": 16.16394,
+      "lon": 119.77189,
+      "source": "PhilGEPS refid=11472993 / LGU Agno"
     },
     {
       "name": "Brgy. Poblacion East Hall",
