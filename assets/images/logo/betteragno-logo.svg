@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 88" width="360" height="88" role="img" aria-label="BetterAgno — Agno, Pangasinan">
+  <g transform="translate(6 6) scale(0.59375)">
+    
+  <defs>
+    <clipPath id="ba-circle">
+      <circle cx="64" cy="64" r="58"/>
+    </clipPath>
+    <linearGradient id="ba-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0032a0"/>
+      <stop offset="100%" stop-color="#001f66"/>
+    </linearGradient>
+    <linearGradient id="ba-sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="100%" stop-color="#f2c91d"/>
+    </linearGradient>
+  </defs>
+  <circle cx="64" cy="64" r="60" fill="url(#ba-sky)" stroke="#f2c91d" stroke-width="4"/>
+  <g clip-path="url(#ba-circle)">
+    <!-- Golden coastal sun rays -->
+    <g opacity="0.95"><rect x="61.5" y="14" width="5" height="16" rx="2.5" fill="#fde047" transform="rotate(-66 64 56)"/><rect x="61.5" y="14" width="5" height="16" rx="2.5" fill="#f2c91d" transform="rotate(-44 64 56)"/><rect x="61.5" y="14" width="5" height="16" rx="2.5" fill="#fde047" transform="rotate(-22 64 56)"/><rect x="61.5" y="14" width="5" height="16" rx="2.5" fill="#f2c91d" transform="rotate(0 64 56)"/><rect x="61.5" y="14" width="5" height="16" rx="2.5" fill="#fde047" transform="rotate(22 64 56)"/><rect x="61.5" y="14" width="5" height="16" rx="2.5" fill="#f2c91d" transform="rotate(44 64 56)"/><rect x="61.5" y="14" width="5" height="16" rx="2.5" fill="#fde047" transform="rotate(66 64 56)"/></g>
+    <circle cx="64" cy="54" r="18" fill="url(#ba-sun)"/>
+    <!-- Stylized geometric Umbrella Rock coastal formation -->
+    <path d="M24 68 C24 52 44 48 64 48 C84 48 104 52 104 68 C94 71 80 71 74 71 L74 92 L54 92 L54 71 C48 71 34 71 24 68 Z" fill="#001f66" stroke="#f2c91d" stroke-width="2.5" stroke-linejoin="round"/>
+    <!-- Companion coastal rock spire -->
+    <path d="M84 74 C84 66 94 64 104 64 C112 64 118 67 118 74 L106 76 L106 94 L94 94 L94 76 Z" fill="#1d4ed8" opacity="0.9"/>
+    <!-- West Philippine Sea waves -->
+    <path d="M4 90 Q24 82 44 90 T84 90 T124 90 L124 104 Q104 96 84 104 T44 104 T4 104 Z" fill="#f2c91d" opacity="0.96"/>
+    <path d="M4 104 Q24 97 44 104 T84 104 T124 104 L124 128 L4 128 Z" fill="#0032a0" opacity="0.96"/>
+    <path d="M12 114 Q38 108 64 114 T116 114" fill="none" stroke="#fde047" stroke-width="3" stroke-linecap="round" opacity="0.85"/>
+  </g>
+
+  </g>
+  <text x="96" y="45" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="30" font-weight="800" letter-spacing="-0.6" fill="#0032a0">Better<tspan fill="#f2c91d">Agno</tspan></text>
+  <text x="97" y="68" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" letter-spacing="0.8" fill="#475569">AGNO, PANGASINAN · OPEN CIVIC PORTAL</text>
+</svg>
