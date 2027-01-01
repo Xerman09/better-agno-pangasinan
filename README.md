@@ -18,7 +18,7 @@
 | **Land Area** | **169.75 km²** (172.4 / km² density) | PSA / NAMRIA |
 | **Income Classification** | **2nd Class Municipality** | RA 11964 / DOF DO 074-2024 (issued Nov. 5, 2024; effective Jan. 1, 2025) |
 | **Registered Voters (2025)** | **21,085** | COMELEC May 12, 2025 NLE |
-| **CY 2026 Annual Budget** | **₱234,500,000.00** | Pangasinan SP Res. No. 802-2026 |
+| **CY 2026 Annual Budget** | **₱234,500,000.00** | Pangasinan SP Res. No. 801-2026 (AIP: SP Res. No. 802-2026) |
 | **GIS Directory POIs** | **20** verified, bbox-checked POIs across 5 categories | OSM / DepEd / Diocese of Alaminos / LGU Agno |
 
 ---
