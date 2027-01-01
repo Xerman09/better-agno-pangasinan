@@ -101,10 +101,61 @@
     </div>
   </div>
 
+  <!-- 2. Site Header Navbar, Global Search & Language Switcher -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="#top" aria-label="BetterAgno Home">
+        <img class="brand-emblem" src="/assets/images/logo/betteragno-emblem.svg" alt="BetterAgno Civic Emblem" width="40" height="40" decoding="async" />
+        <span class="brand-text">
+          <span class="brand-name">Better<span>Agno</span></span>
+          <span class="brand-sub">Agno, Pangasinan</span>
+        </span>
+      </a>
+
+      <nav id="main-nav" class="main-nav" aria-label="Primary Navigation">
+        <a href="#about-agno" data-i18n="nav.about">About</a>
+        <a href="#municipal-services-gateway" data-i18n="nav.services">Services</a>
+        <a href="#transparency" data-i18n="nav.transparency">Transparency</a>
+        <a href="#explore-by-barangay" data-i18n="nav.barangays">Barangays</a>
+        <a href="#gis-directory" data-i18n="nav.map">GIS Map</a>
+        <a href="#landmarks" data-i18n="nav.landmarks">Landmarks</a>
+        <a href="#agno-news-section" data-i18n="nav.news">News</a>
+        <a href="#leadership" data-i18n="nav.leadership">Leadership</a>
+        <a href="#hotlines" data-i18n="nav.hotlines">Hotlines</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="open-search-btn" class="search-trigger" type="button" aria-label="Open Global Search">
+          <span>Search</span>
+          <kbd>Ctrl+K</kbd>
+        </button>
+        <div class="lang-switcher" role="group" aria-label="Language Switcher">
+          <button class="lang-btn active" type="button" data-lang="en" aria-pressed="true">EN</button>
+          <button class="lang-btn" type="button" data-lang="fil" aria-pressed="false">FIL</button>
+          <button class="lang-btn" type="button" data-lang="ilo" aria-pressed="false">ILO</button>
+        </div>
+        <button id="mobile-menu-btn" class="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
   <main id="main-content">
     <h1>BetterAgno — Municipality of Agno, Pangasinan</h1>
   </main>
 
+  <!-- Ctrl+K Global Search Modal -->
+  <div id="search-modal-overlay" class="search-modal-overlay" role="dialog" aria-modal="true" aria-label="Search BetterAgno" hidden>
+    <div class="search-modal">
+      <div class="search-modal-header">
+        <input id="global-search-input" class="search-modal-input" type="search" placeholder="Search 17 barangays, officials, services, landmarks, hotlines..." autocomplete="off" />
+        <button id="close-search-btn" class="btn btn-outline" type="button" style="padding:0.35rem 0.7rem;font-size:0.8rem;">Esc</button>
+      </div>
+      <div id="global-search-results" class="search-results"></div>
+    </div>
+  </div>
+
   <script defer src="/assets/js/advisory-banner.js"></script>
+  <script defer src="/assets/js/global-search.js"></script>
+  <script defer src="/assets/js/translations.js"></script>
 </body>
 </html>
