@@ -139,6 +139,18 @@
     </div>
   </header>
 
+  <!-- 3. Real-Time Civic Info Bar (PHT Clock, Agno Weather, Live PHP FX) -->
+  <div class="info-bar" role="region" aria-label="Live Municipal Status">
+    <div class="container info-bar-inner">
+      <div class="info-items">
+        <span class="info-item"><strong>PHT:</strong> <span id="info-pht-clock" class="tabular-nums">Loading…</span></span>
+        <span class="info-item"><strong>Weather:</strong> <span id="info-weather" class="tabular-nums">Agno (16.1161°N, 119.8028°E)</span></span>
+        <span class="info-item"><strong>FX:</strong> <span id="info-fx" class="tabular-nums">Loading…</span></span>
+      </div>
+      <span class="info-item"><strong>PSGC:</strong> <span class="tabular-nums">0105501000</span> · <strong>ZIP:</strong> 2408</span>
+    </div>
+  </div>
+
   <main id="main-content">
     <h1>BetterAgno — Municipality of Agno, Pangasinan</h1>
   </main>
@@ -157,5 +169,6 @@
   <script defer src="/assets/js/advisory-banner.js"></script>
   <script defer src="/assets/js/global-search.js"></script>
   <script defer src="/assets/js/translations.js"></script>
+  <script defer src="/assets/js/info-bar.js"></script>
 </body>
 </html>
