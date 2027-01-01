@@ -331,6 +331,122 @@
         </div>
       </div>
     </section>
+
+    <!-- 9. Transparency Dashboard: Budget, Procurement, DPWH & COA -->
+    <section id="transparency" class="section section--alt transparency-dashboard-section" aria-labelledby="transparency-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Open Fiscal &amp; Infrastructure Data</span>
+          <h2 id="transparency-heading" class="section-title" data-i18n="transparency.title">Public Finance, DPWH &amp; COA Transparency</h2>
+          <p class="section-subtitle">
+            Verified BLGF CY 2024 financial statements, Sangguniang Panlalawigan-approved CY 2026 Annual Budget (SP Res. No. 802-2026), PhilGEPS procurement records, Agno-verified DPWH Pangasinan 1st DEO contracts, and COA audit reports.
+          </p>
+        </div>
+
+        <!-- KPI Summary Strip -->
+        <div class="grid-5" style="margin-bottom:1.5rem;">
+          <article class="stat-card">
+            <div class="stat-value tabular-nums">₱234.50M</div>
+            <div class="stat-label">CY 2026 Annual Budget</div>
+            <div class="stat-source">Appro. Ord. 01-2026 · SP Res. 802-2026 (June 29, 2026)</div>
+          </article>
+          <article class="stat-card">
+            <div class="stat-value tabular-nums">₱183.3M</div>
+            <div class="stat-label">CY 2024 Revenue</div>
+            <div class="stat-source">BLGF CY 2024 Statement of Receipts</div>
+          </article>
+          <article class="stat-card">
+            <div class="stat-value tabular-nums">₱162.1M</div>
+            <div class="stat-label">CY 2024 Expenditure</div>
+            <div class="stat-source">BLGF CY 2024 Fiscal Report</div>
+          </article>
+          <article class="stat-card">
+            <div class="stat-value tabular-nums">₱436.7M</div>
+            <div class="stat-label">Total Assets (2024)</div>
+            <div class="stat-source">BLGF CY 2024 Balance Sheet</div>
+          </article>
+          <article class="stat-card">
+            <div class="stat-value tabular-nums">₱48.35M</div>
+            <div class="stat-label">Total Liabilities (2024)</div>
+            <div class="stat-source">BLGF CY 2024 · Poverty Incidence: 18.44% (2023)</div>
+          </article>
+        </div>
+
+        <div class="tab-bar" role="tablist" aria-label="Transparency Data Tabs">
+          <button class="tab-btn active" type="button" role="tab" aria-selected="true" data-transparency-tab="budget">CY 2026 Budget &amp; AIP</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-transparency-tab="procurement">PhilGEPS &amp; Procurement</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-transparency-tab="dpwh">DPWH 1st DEO Contracts Map</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-transparency-tab="coa">COA Audit Reports</button>
+        </div>
+
+        <!-- Tab 1: Budget -->
+        <div class="card tab-panel" data-transparency-panel="budget" role="tabpanel">
+          <h3 style="margin-top:0;">Approved CY 2026 Annual Budget &amp; Statutory Allocations</h3>
+          <p style="color:var(--ink-muted);margin-top:0;">Enacted via Appropriation Ordinance No. 01-2026 (Jan. 6, 2026; approved Jan. 12, 2026) and SB Res. No. 001-2026; declared operative by the Sangguniang Panlalawigan of Pangasinan via <strong>SP Res. No. 802-2026</strong> (June 29, 2026).</p>
+          <div class="grid-3" style="margin-top:1rem;">
+            <div class="card" style="background:var(--bg);">
+              <strong class="tabular-nums" style="font-size:1.2rem;color:var(--navy);">₱214,892,685.00</strong>
+              <div style="font-weight:700;font-size:0.86rem;">National Tax Allotment (NTA)</div>
+              <div style="font-size:0.78rem;color:var(--ink-muted);">Primary national share for CY 2026</div>
+            </div>
+            <div class="card" style="background:var(--bg);">
+              <strong class="tabular-nums" style="font-size:1.2rem;color:var(--navy);">₱44,000,000.00</strong>
+              <div style="font-weight:700;font-size:0.86rem;">20% Development Fund (20.47%)</div>
+              <div style="font-size:0.78rem;color:var(--ink-muted);">Exceeds statutory 20% NTA minimum</div>
+            </div>
+            <div class="card" style="background:var(--bg);">
+              <strong class="tabular-nums" style="font-size:1.2rem;color:var(--navy);">₱12,000,000.00</strong>
+              <div style="font-weight:700;font-size:0.86rem;">5% LDRRMF (Disaster Fund)</div>
+              <div style="font-size:0.78rem;color:var(--ink-muted);">70% Mitigation (₱8.4M) + 30% QRF (₱3.6M)</div>
+            </div>
+          </div>
+          <p style="font-size:0.84rem;color:var(--ink-muted);margin:1rem 0 0;">
+            <strong>Prior Supplemental Budgets:</strong> CY 2025 Supplemental Budget No. 2 — <strong>₱6,800,000.00</strong> (Appro. Ord. 02-2025, Sept. 15, 2025; SP Res. 1000-2025, Dec. 1, 2025) · CY 2025 Supplemental Budget No. 3 — <strong>₱5,842,800.00</strong> (SP Res. approved Mar. 2026).
+          </p>
+        </div>
+
+        <!-- Tab 2: Procurement -->
+        <div class="card tab-panel" data-transparency-panel="procurement" role="tabpanel" hidden>
+          <h3 style="margin-top:0;">PhilGEPS &amp; Municipal Procurement Portal</h3>
+          <p style="color:var(--ink-muted);">All competitive public biddings, invitations to bid, and contract awards of the Municipality of Agno and its 17 barangays are published on the Philippine Government Electronic Procurement System (PhilGEPS) under RA 9184.</p>
+          <p style="font-size:0.88rem;"><strong>BAC Secretariat:</strong> Municipal Hall, Rizal St. cor. Regidor St., Brgy. Poblacion East, Agno, Pangasinan 2408 · Official BAC Email: <code>bac.agno@yahoo.com</code></p>
+          <div style="display:flex;gap:0.75rem;flex-wrap:wrap;margin-top:1rem;">
+            <a class="btn btn-navy" href="https://notices.philgeps.gov.ph/" target="_blank" rel="noopener noreferrer">Search PhilGEPS Notices</a>
+            <a class="btn btn-outline" href="https://www.pangasinan.gov.ph/issuances/" target="_blank" rel="noopener noreferrer">Pangasinan SP Issuances</a>
+          </div>
+        </div>
+
+        <!-- Tab 3: DPWH 1st DEO Contracts Explorer -->
+        <div class="card tab-panel" data-transparency-panel="dpwh" role="tabpanel" hidden>
+          <h3 style="margin-top:0;">DPWH Pangasinan 1st DEO — Agno-Verified Contracts Explorer</h3>
+          <p style="color:var(--ink-muted);font-size:0.86rem;margin-top:0;">DPWH Pangasinan 1st DEO (Alaminos City) serves all 10 LGUs of the 1st District. Per Guardrail G1, only contracts whose official DPWH award explicitly names <strong>Agno, Pangasinan</strong> are listed below.</p>
+          <div class="dpwh-explorer">
+            <div id="dpwh-contract-list" class="dpwh-list" aria-label="Verified DPWH Contracts"></div>
+            <div id="dpwh-leaflet-map" class="leaflet-box" aria-label="DPWH Projects Map of Agno"></div>
+          </div>
+        </div>
+
+        <!-- Tab 4: COA Reports -->
+        <div class="card tab-panel" data-transparency-panel="coa" role="tabpanel" hidden>
+          <h3 style="margin-top:0;">Commission on Audit (COA) — Annual Audit Reports</h3>
+          <p style="color:var(--ink-muted);margin-top:0;">Official Annual Audit Reports (AARs) for the Municipality of Agno, Pangasinan (Region I — Local Government Sector) published by the Commission on Audit.</p>
+          <div style="font-size:0.82rem;font-weight:700;color:var(--navy);">Public Audit Archive Coverage (2018–2024): 100% Linked to COA Official Portal</div>
+          <div class="progress-track" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100">
+            <div class="progress-fill" style="width:100%;"></div>
+          </div>
+          <details open style="margin-bottom:0.65rem;">
+            <summary style="cursor:pointer;font-weight:700;color:var(--navy);">CY 2023–2024 Annual Audit Reports &amp; Financial Statements</summary>
+            <p style="margin:0.5rem 0 0;font-size:0.86rem;color:var(--ink-muted);">Browse official COA Region I Local Government Audit Reports for the Municipality of Agno, Pangasinan directly on the Commission on Audit website.</p>
+            <a class="btn btn-outline" style="margin-top:0.6rem;" href="https://www.coa.gov.ph/reports/annual-audit-reports/aar-local-government-units/#47-5135-wpfd-pangasinan" target="_blank" rel="noopener noreferrer">Open COA Pangasinan LGU Archive</a>
+          </details>
+          <details>
+            <summary style="cursor:pointer;font-weight:700;color:var(--navy);">BLGF Statement of Receipts &amp; Expenditures (SRE)</summary>
+            <p style="margin:0.5rem 0 0;font-size:0.86rem;color:var(--ink-muted);">Verify CY 2024 municipal revenue (₱183.3M), expenditures (₱162.1M), assets (₱436.7M), and liabilities (₱48.35M) via the Bureau of Local Government Finance.</p>
+            <a class="btn btn-outline" style="margin-top:0.6rem;" href="https://blgf.gov.ph/" target="_blank" rel="noopener noreferrer">Open DOF-BLGF Portal</a>
+          </details>
+        </div>
+      </div>
+    </section>
   </main>
 
   <!-- Ctrl+K Global Search Modal -->
@@ -344,9 +460,11 @@
     </div>
   </div>
 
+  <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
   <script defer src="/assets/js/advisory-banner.js"></script>
   <script defer src="/assets/js/global-search.js"></script>
   <script defer src="/assets/js/translations.js"></script>
   <script defer src="/assets/js/info-bar.js"></script>
+  <script defer src="/assets/js/transparency-dashboard.js"></script>
 </body>
 </html>
