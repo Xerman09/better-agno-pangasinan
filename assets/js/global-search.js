@@ -56,7 +56,7 @@
     { title: 'Agno MDRRMO Rescue Hotline', category: 'Hotline', meta: '0956-350-9731 / 0928-449-0288 · Disaster Response', href: '#hotlines' },
     { title: 'Agno Municipal Police Station (PNP)', category: 'Hotline', meta: '0998-598-5153 / 0915-857-4117 · 24/7 Police Assistance', href: '#hotlines' },
     { title: 'Agno Fire Station (BFP)', category: 'Hotline', meta: '0917-184-5611 · Fire & Rescue', href: '#hotlines' },
-    { title: 'PANELCO I North Area Sub Office (Bani/Agno)', category: 'Hotline', meta: '0999-990-5173 / 0947-890-9967 · Main: (075) 553-2200', href: '#hotlines' },
+    { title: 'PANELCO I North Area Sub Office (Bani/Agno)', category: 'Hotline', meta: '0999-990-5173 · Main Office: (075) 553-2200 / 0928-502-7969', href: '#hotlines' },
     { title: 'Pangasinan PDRRMO', category: 'Hotline', meta: '(075) 600-0692 · Provincial Disaster Operations', href: '#hotlines' }
   ];
 

@@ -129,7 +129,7 @@ Only contracts explicitly naming **Agno, Pangasinan** are included:
 - **Agno Fire Station (BFP):** `0917-184-5611` *(Provincial OPFM Pangasinan: `(075) 569-5387` / `(075) 568-6053`)*
 - **Agno Rural Health Unit (RHU):** `0998-546-8409` *(verified via PhilHealth CY 2026 Accredited Facility Registry `ABPP_093026.pdf`; email: `agnopang.rhu2408@yahoo.com`)*
 - **PANELCO I (Pangasinan I Electric Cooperative, San Jose, Bani):**
-  - North Area Sub Office (Bani / Agno): `0999-990-5173` / `0947-890-9967`
+  - North Area Sub Office: `0999-990-5173` (Bani / Agno) · `0947-890-9967` (Bolinao / Anda)
   - Main Office / Consumer Welfare Hotline: `0928-502-7969` / `(075) 553-2200`
 - **Municipal Hall & Local Water Services:** Municipal Hall address verified via PhilGEPS (`refid=11420158`): **Municipal Hall, Rizal St., cor. Regidor St., Brgy. Poblacion East, Agno, Pangasinan 2408** (eLGU BAC email: `bac.agno@yahoo.com`). No separate public landline for Agno Water District is listed in LWUA/LGU registries; residents coordinate with the Municipal Engineering / Waterworks Desk at Municipal Hall or call MDRRMO/Provincial hotlines.
 
