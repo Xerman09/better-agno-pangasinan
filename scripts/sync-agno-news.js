@@ -70,7 +70,8 @@ function parseItems(xml) {
     // Strip trailing " - Source" from Google News title
     const cleanTitle = rawTitle.replace(/\s+-\s+[^-]+$/, '').trim();
     if (!cleanTitle || cleanTitle.length < 18 || cleanTitle.length > 155) continue;
-    if (/^(facebook|instagram|tiktok|youtube)$/i.test(source.trim())) continue;
+    if (/^(facebook|instagram|tiktok|youtube|accuweather)$/i.test(source.trim())) continue;
+    if (/\bweather forecast\b/i.test(cleanTitle)) continue;
     if (MOJIBAKE_RE.test(cleanTitle)) continue;
     if (EXCLUDE_RE.test(cleanTitle) || EXCLUDE_RE.test(source)) continue;
     if (!/agno/i.test(cleanTitle) && !/pangasinan/i.test(cleanTitle)) continue;
