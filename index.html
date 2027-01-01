@@ -447,6 +447,51 @@
         </div>
       </div>
     </section>
+
+    <!-- 10. Explore by Barangay (#explore-by-barangay) -->
+    <section id="explore-by-barangay" class="section" aria-labelledby="barangay-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">17 Official Barangays</span>
+          <h2 id="barangay-heading" class="section-title" data-i18n="barangays.title">Explore Agno by Barangay</h2>
+          <p class="section-subtitle">
+            Click any barangay on the Voronoi-clipped municipal map or use the selector to inspect verified PSA 2024 POPCEN, PSA 2020 CPH, and COMELEC May 2025 registered voter counts (municipal totals: <strong>29,270</strong> / <strong>29,947</strong> / <strong>21,085</strong>).
+          </p>
+        </div>
+
+        <div class="barangay-explorer-grid">
+          <div class="barangay-svg-wrap">
+            <svg id="agno-barangay-svg" class="barangay-svg" viewBox="0 0 420 520" role="img" aria-label="Interactive Barangay Map of Agno, Pangasinan"></svg>
+          </div>
+
+          <aside class="card" aria-live="polite">
+            <label for="barangay-select" style="display:block;font-size:0.8rem;font-weight:700;color:var(--ink-muted);margin-bottom:0.35rem;">Select Barangay (17 Official Barangays)</label>
+            <select id="barangay-select" style="width:100%;padding:0.6rem;border:1px solid var(--border);border-radius:8px;font-weight:600;margin-bottom:1.1rem;"></select>
+
+            <h3 id="brgy-detail-name" style="margin:0 0 0.2rem;font-size:1.35rem;color:var(--navy);">Barangay Poblacion East</h3>
+            <div id="brgy-detail-psgc" style="font-size:0.8rem;color:var(--ink-muted);margin-bottom:1rem;">PSGC: 0105501014 · ZIP 2408</div>
+
+            <div class="grid-3" style="margin-bottom:1rem;">
+              <div class="card" style="padding:0.75rem;background:var(--bg);">
+                <div id="brgy-detail-pop2024" class="tabular-nums" style="font-size:1.25rem;font-weight:800;color:var(--navy);">1,389</div>
+                <div style="font-size:0.75rem;color:var(--ink-muted);">PSA 2024 Pop.</div>
+              </div>
+              <div class="card" style="padding:0.75rem;background:var(--bg);">
+                <div id="brgy-detail-pop2020" class="tabular-nums" style="font-size:1.25rem;font-weight:800;color:var(--navy);">1,531</div>
+                <div style="font-size:0.75rem;color:var(--ink-muted);">PSA 2020 Pop.</div>
+              </div>
+              <div class="card" style="padding:0.75rem;background:var(--bg);">
+                <div id="brgy-detail-voters" class="tabular-nums" style="font-size:1.25rem;font-weight:800;color:var(--navy);">1,225</div>
+                <div style="font-size:0.75rem;color:var(--ink-muted);">2025 Voters</div>
+              </div>
+            </div>
+
+            <p id="brgy-detail-notes" style="font-size:0.88rem;color:var(--ink-muted);margin:0 0 1rem;"></p>
+            <a id="brgy-detail-dir" class="btn btn-navy" href="https://www.google.com/maps/dir/?api=1&destination=16.11497,119.80142" target="_blank" rel="noopener noreferrer">Get Google Maps Directions</a>
+          </aside>
+        </div>
+      </div>
+    </section>
   </main>
 
   <!-- Ctrl+K Global Search Modal -->
@@ -466,5 +511,6 @@
   <script defer src="/assets/js/translations.js"></script>
   <script defer src="/assets/js/info-bar.js"></script>
   <script defer src="/assets/js/transparency-dashboard.js"></script>
+  <script defer src="/assets/js/barangay-explorer.js"></script>
 </body>
 </html>
