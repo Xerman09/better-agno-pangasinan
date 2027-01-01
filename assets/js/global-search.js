@@ -13,7 +13,7 @@
     { title: 'Brgy. Gayusan', category: 'Barangay', meta: '2024 Pop: 1,495 · 2020: 1,318 · 2025 Voters: 1,007', href: '#explore-by-barangay', brgy: 'Gayusan' },
     { title: 'Brgy. Macaboboni', category: 'Barangay', meta: '2024 Pop: 2,660 · 2020: 2,664 · 2025 Voters: 2,080 · Abagatanen Beach', href: '#explore-by-barangay', brgy: 'Macaboboni' },
     { title: 'Brgy. Magsaysay', category: 'Barangay', meta: '2024 Pop: 1,302 · 2020: 1,548 · 2025 Voters: 1,011', href: '#explore-by-barangay', brgy: 'Magsaysay' },
-    { title: 'Brgy. Namatucan', category: 'Barangay', meta: '2024 Pop: 1,116 · 2020: 1,248 · 2025 Voters: 824 · Dalayap Cave', href: '#explore-by-barangay', brgy: 'Namatucan' },
+    { title: 'Brgy. Namatucan', category: 'Barangay', meta: '2024 Pop: 1,116 · 2020: 1,248 · 2025 Voters: 824', href: '#explore-by-barangay', brgy: 'Namatucan' },
     { title: 'Brgy. Patar', category: 'Barangay', meta: '2024 Pop: 947 · 2020: 1,064 · 2025 Voters: 758', href: '#explore-by-barangay', brgy: 'Patar' },
     { title: 'Brgy. Poblacion East', category: 'Barangay', meta: '2024 Pop: 1,389 · 2020: 1,531 · 2025 Voters: 1,225 · Municipal Hall & Parish', href: '#explore-by-barangay', brgy: 'Poblacion East' },
     { title: 'Brgy. Poblacion West', category: 'Barangay', meta: '2024 Pop: 1,190 · 2020: 1,214 · 2025 Voters: 958 · Agno NHS', href: '#explore-by-barangay', brgy: 'Poblacion West' },
