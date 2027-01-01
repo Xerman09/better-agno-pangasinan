@@ -103,8 +103,8 @@ All 17 barangays verified against PSA 2020 CPH, PSA 2024 POPCEN, and COMELEC May
 
 Verified from COMELEC election records (`dynasties.bettergov.ph/province/pangasinan/agno`):
 - **2001–2007:** Hon. Leticia Rosete *(elected 2001, re-elected 2004)*
-- **2007–2010:** Hon. Arthur Cabantac *(elected 2007)*
-- **2010–2016:** Hon. Jose N. Pajeta Jr. *(elected 2010, re-elected 2013)*
+- **2007–2008:** Hon. Arthur Cabantac *(elected 2007; died in office Aug. 2008)*
+- **2008–2016:** Hon. Jose N. Pajeta Jr. *(succeeded as Vice Mayor in Aug. 2008; elected 2010, re-elected 2013)*
 - **2016–2019:** Hon. Joel Pajeta *(elected 2016)*
 - **2019–2025:** Hon. Gualberto R. Sison *(elected 2019, re-elected 2022)*
 - **2025–Present:** Hon. John N. Celeste *(elected May 12, 2025)*
