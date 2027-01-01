@@ -512,6 +512,51 @@
         <div id="gis-leaflet-map" class="leaflet-box" aria-label="Interactive GIS Map of Agno, Pangasinan"></div>
       </div>
     </section>
+
+    <!-- 12. Weather & Interactive Map + Live Typhoon Radar (Windy) -->
+    <section id="weather-map" class="section weather-map-section" aria-labelledby="weather-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Coastal Weather &amp; Radar</span>
+          <h2 id="weather-heading" class="section-title">Weather, Street Map &amp; Live Typhoon Radar</h2>
+          <p class="section-subtitle">
+            Live Open-Meteo conditions for Agno, Pangasinan (ZIP 2408 · 16.1161° N, 119.8028° E) paired with an interactive street map and Windy live wind/typhoon radar along the West Philippine Sea.
+          </p>
+        </div>
+
+        <div class="weather-map-grid">
+          <aside class="card" style="display:flex;flex-direction:column;justify-content:space-between;gap:1rem;">
+            <div>
+              <div style="font-size:0.78rem;font-weight:700;color:var(--navy);text-transform:uppercase;">Live Agno Weather</div>
+              <div id="weather-card-temp" class="tabular-nums" style="font-size:2.6rem;font-weight:800;color:var(--navy);line-height:1.1;margin:0.35rem 0;">—</div>
+              <div id="weather-card-cond" style="font-weight:700;font-size:1rem;">Fetching Open-Meteo…</div>
+              <div id="weather-card-meta" style="font-size:0.82rem;color:var(--ink-muted);margin-top:0.35rem;">16.1161° N, 119.8028° E · ZIP 2408</div>
+            </div>
+            <div style="display:flex;flex-direction:column;gap:0.5rem;">
+              <a class="btn btn-navy" href="https://www.google.com/maps/search/?api=1&query=16.1161,119.8028" target="_blank" rel="noopener noreferrer">Open in Google Maps</a>
+              <a class="btn btn-outline" href="https://bagong.pagasa.dost.gov.ph/" target="_blank" rel="noopener noreferrer">DOST-PAGASA Bulletins</a>
+              <a class="btn btn-outline" href="https://noah.up.edu.ph/" target="_blank" rel="noopener noreferrer">UP Project NOAH Hazards</a>
+            </div>
+          </aside>
+
+          <div>
+            <div class="tab-bar" role="tablist" aria-label="Map View Toggle">
+              <button id="tab-street-map" class="tab-btn active" type="button" role="tab" aria-selected="true">Street Map</button>
+              <button id="tab-windy-radar" class="tab-btn" type="button" role="tab" aria-selected="false">Live Typhoon Radar (Windy)</button>
+            </div>
+            <div id="panel-street-map" role="tabpanel">
+              <div id="agno-street-map" class="leaflet-box" aria-label="Agno Street Map"></div>
+              <noscript>
+                <iframe class="radar-frame" title="OpenStreetMap of Agno, Pangasinan" src="https://www.openstreetmap.org/export/embed.html?bbox=119.735%2C15.985%2C119.890%2C16.205&amp;layer=mapnik&amp;marker=16.1161%2C119.8028"></iframe>
+              </noscript>
+            </div>
+            <div id="panel-windy-radar" role="tabpanel" hidden>
+              <iframe id="windy-radar-iframe" class="radar-frame" title="Windy Live Typhoon Radar for Agno, Pangasinan" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
   <!-- Ctrl+K Global Search Modal -->
@@ -533,5 +578,7 @@
   <script defer src="/assets/js/transparency-dashboard.js"></script>
   <script defer src="/assets/js/barangay-explorer.js"></script>
   <script defer src="/assets/js/gis-explorer.js"></script>
+  <script defer src="/assets/js/weather-map.js"></script>
+  <script defer src="/assets/js/windy-radar.js"></script>
 </body>
 </html>
