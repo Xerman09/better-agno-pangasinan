@@ -1,0 +1,211 @@
+{
+  "municipality": "Agno, Pangasinan",
+  "psgc": "0105501000",
+  "center": [16.1161, 119.8028],
+  "bbox": {
+    "minLat": 15.985,
+    "maxLat": 16.205,
+    "minLon": 119.735,
+    "maxLon": 119.89
+  },
+  "boundary": [
+    [16.202, 119.758],
+    [16.200, 119.795],
+    [16.178, 119.832],
+    [16.150, 119.860],
+    [16.122, 119.882],
+    [16.088, 119.876],
+    [16.062, 119.845],
+    [16.028, 119.826],
+    [15.994, 119.812],
+    [15.988, 119.776],
+    [16.008, 119.752],
+    [16.050, 119.758],
+    [16.090, 119.760],
+    [16.132, 119.762],
+    [16.170, 119.756],
+    [16.202, 119.758]
+  ],
+  "pois": [
+    {
+      "name": "Agno Municipal Hall (Presidencia)",
+      "category": "Municipal Gov",
+      "barangay": "Brgy. Poblacion East",
+      "address": "Rizal St. cor. Regidor St., Brgy. Poblacion East, Agno, Pangasinan 2408",
+      "lat": 16.11566,
+      "lon": 119.79903,
+      "source": "PhilGEPS / OSM Node 198526656"
+    },
+    {
+      "name": "Agno Municipal Police Station (PNP)",
+      "category": "Municipal Gov",
+      "barangay": "Brgy. Poblacion East",
+      "address": "Brgy. Poblacion East, Agno, Pangasinan · Hotline: 0998-598-5153",
+      "lat": 16.11595,
+      "lon": 119.7996,
+      "source": "PNP / LGU Agno"
+    },
+    {
+      "name": "Agno Fire Station (BFP)",
+      "category": "Municipal Gov",
+      "barangay": "Brgy. Poblacion East",
+      "address": "Brgy. Poblacion East, Agno, Pangasinan · Hotline: 0917-184-5611",
+      "lat": 16.1152,
+      "lon": 119.7998,
+      "source": "BFP Region I / LGU Agno"
+    },
+    {
+      "name": "PAGASA Agno Doppler Radar Station",
+      "category": "Municipal Gov",
+      "barangay": "Brgy. Boboy",
+      "address": "Brgy. Boboy, Agno, Pangasinan",
+      "lat": 16.1535,
+      "lon": 119.77514,
+      "source": "DOST-PAGASA / OpenStreetMap"
+    },
+    {
+      "name": "Agno Rural Health Unit (RHU)",
+      "category": "Health / Clinic",
+      "barangay": "Brgy. Poblacion East",
+      "address": "Municipal Hall Compound, Brgy. Poblacion East · Hotline: 0998-546-8409",
+      "lat": 16.11545,
+      "lon": 119.79865,
+      "source": "PhilHealth CY 2026 ABPP Registry"
+    },
+    {
+      "name": "Agno National High School (ID: 300154)",
+      "category": "Schools",
+      "barangay": "Brgy. Poblacion West",
+      "address": "Mabini St., Brgy. Poblacion West, Agno, Pangasinan (1,697 learners SY 2024–25)",
+      "lat": 16.11916,
+      "lon": 119.79572,
+      "source": "DepEd SDO Pangasinan I / OSM"
+    },
+    {
+      "name": "Agno Central School",
+      "category": "Schools",
+      "barangay": "Brgy. Poblacion West",
+      "address": "Brgy. Poblacion West, Agno, Pangasinan",
+      "lat": 16.1186,
+      "lon": 119.79676,
+      "source": "DepEd SDO Pangasinan I / OSM"
+    },
+    {
+      "name": "Don Aurelio Evangelista Memorial Elementary School (ID: 101139)",
+      "category": "Schools",
+      "barangay": "Brgy. Bangan-Oda",
+      "address": "Brgy. Bangan-Oda, Agno, Pangasinan (DPWH 25AG0249SVP)",
+      "lat": 16.10831,
+      "lon": 119.83071,
+      "source": "DepEd / DPWH 1st DEO / OSM"
+    },
+    {
+      "name": "Aloleng Elementary School",
+      "category": "Schools",
+      "barangay": "Brgy. Aloleng",
+      "address": "Brgy. Aloleng, Agno, Pangasinan",
+      "lat": 16.12322,
+      "lon": 119.78402,
+      "source": "DepEd / OSM"
+    },
+    {
+      "name": "Juan Niño Elementary School",
+      "category": "Schools",
+      "barangay": "Brgy. Boboy",
+      "address": "Brgy. Boboy, Agno, Pangasinan",
+      "lat": 16.15128,
+      "lon": 119.78222,
+      "source": "DepEd / OSM"
+    },
+    {
+      "name": "Justice Potenciano P. Pecson Elementary School",
+      "category": "Schools",
+      "barangay": "Brgy. Dangley",
+      "address": "Brgy. Dangley, Agno, Pangasinan",
+      "lat": 16.11361,
+      "lon": 119.79207,
+      "source": "DepEd / OSM"
+    },
+    {
+      "name": "Aroas Elementary School",
+      "category": "Schools",
+      "barangay": "Brgy. Magsaysay",
+      "address": "Brgy. Magsaysay, Agno, Pangasinan",
+      "lat": 16.09099,
+      "lon": 119.80175,
+      "source": "DepEd / OSM"
+    },
+    {
+      "name": "Allabon Elementary School",
+      "category": "Schools",
+      "barangay": "Brgy. Allabon",
+      "address": "Brgy. Allabon, Agno, Pangasinan",
+      "lat": 16.01817,
+      "lon": 119.79581,
+      "source": "DepEd / OSM"
+    },
+    {
+      "name": "Viga Elementary School",
+      "category": "Schools",
+      "barangay": "Brgy. Viga",
+      "address": "Brgy. Viga, Agno, Pangasinan",
+      "lat": 16.11783,
+      "lon": 119.86171,
+      "source": "DepEd / OSM"
+    },
+    {
+      "name": "St. Catherine of Alexandria Parish Church",
+      "category": "Landmarks",
+      "barangay": "Brgy. Poblacion East",
+      "address": "Brgy. Poblacion East, Agno, Pangasinan · Diocese of Alaminos",
+      "lat": 16.11683,
+      "lon": 119.79979,
+      "source": "Diocese of Alaminos / OSM"
+    },
+    {
+      "name": "Umbrella Rocks (Sitio Sabangan Norte)",
+      "category": "Landmarks",
+      "barangay": "Brgy. Boboy",
+      "address": "Sitio Sabangan Norte, Brgy. Boboy, Agno, Pangasinan",
+      "lat": 16.13393,
+      "lon": 119.77638,
+      "source": "DICT eLGU Agno / OSM"
+    },
+    {
+      "name": "Abagatanen Beach",
+      "category": "Landmarks",
+      "barangay": "Brgy. Boboy",
+      "address": "Brgy. Boboy, Agno, Pangasinan · West Philippine Sea Coast",
+      "lat": 16.1462,
+      "lon": 119.7661,
+      "source": "LGU Agno Coastal Directory"
+    },
+    {
+      "name": "Brgy. Poblacion East Hall",
+      "category": "Barangay",
+      "barangay": "Brgy. Poblacion East",
+      "address": "Brgy. Poblacion East, Agno, Pangasinan",
+      "lat": 16.11497,
+      "lon": 119.80142,
+      "source": "PhilGEPS / PSA PSGC 0105501014"
+    },
+    {
+      "name": "Brgy. Boboy Hall",
+      "category": "Barangay",
+      "barangay": "Brgy. Boboy",
+      "address": "Brgy. Boboy, Agno, Pangasinan (Largest barangay · 3,662 pop.)",
+      "lat": 16.1508,
+      "lon": 119.783,
+      "source": "PSA PSGC 0105501005"
+    },
+    {
+      "name": "Brgy. Bangan-Oda Hall",
+      "category": "Barangay",
+      "barangay": "Brgy. Bangan-Oda",
+      "address": "Brgy. Bangan-Oda, Agno, Pangasinan (2nd largest · 3,660 pop.)",
+      "lat": 16.11534,
+      "lon": 119.81609,
+      "source": "PSA PSGC 0105501003"
+    }
+  ]
+}

@@ -492,6 +492,26 @@
         </div>
       </div>
     </section>
+
+    <!-- 11. Municipal Geospatial Directory (#gis-directory) -->
+    <section id="gis-directory" class="section section--alt" aria-labelledby="gis-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Geospatial Open Data</span>
+          <h2 id="gis-heading" class="section-title" data-i18n="gis.title">Municipal Geospatial Directory</h2>
+          <p class="section-subtitle">
+            20 verified, bounding-box-checked points of interest across 5 categories — Municipal Gov, Barangay, Health / Clinic, Schools, and Landmarks — with exact barangay parcel attributions.
+          </p>
+        </div>
+
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.75rem;margin-bottom:0.75rem;">
+          <div id="gis-filter-bar" class="gis-filter-bar" role="group" aria-label="Filter GIS categories"></div>
+          <span id="gis-poi-count" style="font-size:0.82rem;font-weight:700;color:var(--ink-muted);">Showing 20 of 20 verified POIs</span>
+        </div>
+
+        <div id="gis-leaflet-map" class="leaflet-box" aria-label="Interactive GIS Map of Agno, Pangasinan"></div>
+      </div>
+    </section>
   </main>
 
   <!-- Ctrl+K Global Search Modal -->
@@ -512,5 +532,6 @@
   <script defer src="/assets/js/info-bar.js"></script>
   <script defer src="/assets/js/transparency-dashboard.js"></script>
   <script defer src="/assets/js/barangay-explorer.js"></script>
+  <script defer src="/assets/js/gis-explorer.js"></script>
 </body>
 </html>
