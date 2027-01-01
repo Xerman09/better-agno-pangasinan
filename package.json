@@ -1,0 +1,25 @@
+{
+  "name": "betteragno",
+  "version": "1.0.0",
+  "description": "BetterAgno — Volunteer-run open civic portal for the Municipality of Agno, Pangasinan (Ilocos Region, Philippines).",
+  "homepage": "https://betteragno.org",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Xerman09/better-agno-pangasinan.git"
+  },
+  "license": "MIT",
+  "scripts": {
+    "verify": "node scripts/verify-pr-gate.js",
+    "gen-logo": "node scripts/generate_agno_logo.js",
+    "sync-news": "node scripts/sync-agno-news.js",
+    "sync-seo": "node scripts/sync-seo-domain.js https://betteragno.org"
+  },
+  "keywords": [
+    "agno",
+    "pangasinan",
+    "bettergov",
+    "civic-tech",
+    "open-data",
+    "philippines"
+  ]
+}
