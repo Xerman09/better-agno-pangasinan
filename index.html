@@ -886,10 +886,73 @@
         <div style="display:flex;gap:0.75rem;flex-wrap:wrap;">
           <a class="btn btn-primary" href="https://github.com/Xerman09/better-agno-pangasinan" target="_blank" rel="noopener noreferrer">View Source on GitHub</a>
           <a class="btn btn-secondary" href="https://discord.gg/bettergov" target="_blank" rel="noopener noreferrer">Join BetterGov Discord</a>
+          <button id="open-vol-popup" class="btn btn-secondary" type="button">Volunteer for Agno</button>
         </div>
       </div>
     </section>
   </main>
+
+  <!-- 22. Site Footer (.site-footer) -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img src="/assets/images/logo/betteragno-logo-dark.svg" alt="BetterAgno — Agno, Pangasinan" width="240" height="58" loading="lazy" decoding="async" style="margin-bottom:0.75rem;" />
+          <p style="margin:0;color:#94a3b8;font-size:0.84rem;">
+            Independent, volunteer-run open civic portal for the Municipality of Agno, Province of Pangasinan (PSGC 0105501000 · ZIP 2408). Zero synthetic data.
+          </p>
+        </div>
+        <div>
+          <strong style="color:#fff;display:block;margin-bottom:0.6rem;">Civic Sections</strong>
+          <ul style="list-style:none;padding:0;margin:0;display:grid;gap:0.4rem;">
+            <li><a href="#about-agno">About Agno</a></li>
+            <li><a href="#municipal-services-gateway">Citizen Services</a></li>
+            <li><a href="#transparency">Transparency &amp; DPWH</a></li>
+            <li><a href="#explore-by-barangay">17 Barangays</a></li>
+          </ul>
+        </div>
+        <div>
+          <strong style="color:#fff;display:block;margin-bottom:0.6rem;">Authoritative Portals</strong>
+          <ul style="list-style:none;padding:0;margin:0;display:grid;gap:0.4rem;">
+            <li><a href="https://elgu-agno-pangasinan-news.e.gov.ph/news" target="_blank" rel="noopener noreferrer">DICT eLGU Agno</a></li>
+            <li><a href="https://www.pangasinan.gov.ph/city-municipalities/agno/" target="_blank" rel="noopener noreferrer">Province of Pangasinan</a></li>
+            <li><a href="https://www.coa.gov.ph/" target="_blank" rel="noopener noreferrer">Commission on Audit (COA)</a></li>
+            <li><a href="https://www.facebook.com/MunicipalityOfAgnoPangasinan" target="_blank" rel="noopener noreferrer">LGU Agno Facebook</a></li>
+          </ul>
+        </div>
+        <div>
+          <strong style="color:#fff;display:block;margin-bottom:0.6rem;">Open Source &amp; Emergency</strong>
+          <ul style="list-style:none;padding:0;margin:0;display:grid;gap:0.4rem;">
+            <li><a href="/offline.html">Offline Hotlines Card</a></li>
+            <li><a href="mailto:volunteer@betteragno.org">volunteer@betteragno.org</a></li>
+            <li><a href="https://github.com/Xerman09/better-agno-pangasinan" target="_blank" rel="noopener noreferrer">GitHub Repository</a></li>
+            <li><a href="tel:911">National Emergency: 911</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>BetterAgno (betteragno.org) · Not an official LGU website; built by volunteers for Agno residents.</span>
+        <span>MIT License · Cost to the people of Agno: ₱0</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 23. Volunteer Resident Modal (#vol-popup-overlay) -->
+  <div id="vol-popup-overlay" class="search-modal-overlay" role="dialog" aria-modal="true" aria-label="Volunteer for BetterAgno" hidden>
+    <div class="search-modal" style="padding:1.5rem;">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:0.75rem;">
+        <h3 style="margin:0;color:var(--navy);">Volunteer with BetterAgno</h3>
+        <button id="close-vol-popup" class="btn btn-outline" type="button" style="padding:0.3rem 0.65rem;font-size:0.8rem;">Close</button>
+      </div>
+      <p style="margin:0 0 1rem;font-size:0.9rem;color:var(--ink-muted);">
+        Are you an Agno resident, student, civic researcher, or developer? Help verify barangay data, DPWH Pangasinan 1st DEO projects, and public Citizen’s Charter schedules for Agno, Pangasinan.
+      </p>
+      <div style="display:flex;gap:0.65rem;flex-wrap:wrap;">
+        <a class="btn btn-navy" href="mailto:volunteer@betteragno.org">Email volunteer@betteragno.org</a>
+        <a class="btn btn-outline" href="https://github.com/Xerman09/better-agno-pangasinan" target="_blank" rel="noopener noreferrer">Contribute on GitHub</a>
+      </div>
+    </div>
+  </div>
 
   <!-- Ctrl+K Global Search Modal -->
   <div id="search-modal-overlay" class="search-modal-overlay" role="dialog" aria-modal="true" aria-label="Search BetterAgno" hidden>
@@ -900,6 +963,14 @@
       </div>
       <div id="global-search-results" class="search-results"></div>
     </div>
+  </div>
+
+  <!-- Floating Accessibility Bar -->
+  <div class="a11y-bar" role="region" aria-label="Accessibility Controls">
+    <button id="a11y-font-dec" class="a11y-btn" type="button" aria-label="Decrease text size">A-</button>
+    <button id="a11y-font-reset" class="a11y-btn" type="button" aria-label="Reset text size">A</button>
+    <button id="a11y-font-inc" class="a11y-btn" type="button" aria-label="Increase text size">A+</button>
+    <button id="a11y-contrast" class="a11y-btn" type="button" aria-pressed="false" aria-label="Toggle high contrast">Contrast</button>
   </div>
 
   <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
@@ -914,5 +985,7 @@
   <script defer src="/assets/js/windy-radar.js"></script>
   <script defer src="/assets/js/news-headlines.js"></script>
   <script defer src="/assets/js/fb-feed.js"></script>
+  <script defer src="/assets/js/human-check.js"></script>
+  <script defer src="/assets/js/accessibility-bar.js"></script>
 </body>
 </html>
